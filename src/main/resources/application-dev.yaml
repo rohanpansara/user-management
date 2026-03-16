@@ -1,0 +1,17 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /api/v1
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/tatvasoft
+    username: root
+    password: r@@T0000
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+jwt:
+  secret: 2JK7CBVuZVQdDBcuYGc8Q6DN6Ac1rpUlpK9mkACsfneE9NW1AxvFM6hGbjp2UoTm3fsegvmUyu47BDeLFAmipw==
+  expiry-hours: 8
